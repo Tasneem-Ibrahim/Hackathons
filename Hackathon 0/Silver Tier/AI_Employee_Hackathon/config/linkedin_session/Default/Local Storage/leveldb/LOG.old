@@ -1,0 +1,6 @@
+2026/02/25-15:57:39.731 51c Reusing MANIFEST C:\Workflows\SandBox\PIAIC\Hackathon 0\Silver Tier\AI_Employee_Hackathon\config\linkedin_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/02/25-15:57:39.751 51c Recovering log #3
+2026/02/25-15:57:39.764 51c Reusing old log C:\Workflows\SandBox\PIAIC\Hackathon 0\Silver Tier\AI_Employee_Hackathon\config\linkedin_session\Default\Local Storage\leveldb/000003.log 
+2026/02/25-15:58:39.777 2630 Level-0 table #5: started
+2026/02/25-15:58:39.787 2630 Level-0 table #5: 39325 bytes OK
+2026/02/25-15:58:39.795 2630 Delete type=0 #3

@@ -1,0 +1,1081 @@
+{
+  "date": "2026-03-07",
+  "entries": [
+    {
+      "timestamp": "2026-03-07T14:41:54Z",
+      "correlation_id": "28e0a005-6735-4033-bbdd-030bfb141e09",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:41:55Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "e81e3b29-a2f7-405e-a1e9-a53a790c9a04",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-client-request-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc8b9e3beafd80",
+        "subject": "Client Request",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "f0b0e556-cf63-4d68-aa7f-d0527a2a2dfb",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-the-psychology-of-people-who-go-silent-when-they-r-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc60f182071cfb",
+        "subject": "The Psychology of People Who Go Silent When They’re Hurt | George J. Ziogas in Infinite Impulse",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "03cb68a7-63b9-4718-bd82-4f83b782890a",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-product-update-profile-activity-tab-choose-what-sh-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc4f4983d26c3b",
+        "subject": "Product update: Profile activity tab. Choose what shows up.",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "514f7c58-024e-4e14-8c58-d34cd01406fb",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-openai-finally-drops-gpt-5-4-watch-ai-use-your-com-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc48faf073c609",
+        "subject": "OpenAI Finally Drops GPT-5.4. Watch AI Use Your Computer.",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "f60e8217-c0fa-424c-a342-cc2ddcda44e7",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-tasneem-follow-azad-chaiwala-chief-executive-offic-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc4750502a8e3c",
+        "subject": "Tasneem, follow Azad Chaiwala - Chief Executive Officer at ChaiCon",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "6056c66b-d396-42fc-a55b-a3c388eaa437",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-tasneem-add-razia-fatima-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc405dae11bbaa",
+        "subject": "💬 Tasneem, add Razia Fatima",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:20Z",
+      "correlation_id": "61600c89-6355-451e-8b34-2e827ca6e334",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-we-can-match-your-95-raise-the-counteroffer-that-c-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc3b2cc6ff4791",
+        "subject": "“We Can Match Your 95% Raise” — The Counteroffer That Came Too Late",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:21Z",
+      "correlation_id": "8ec079e4-f421-4776-b9c8-5ca372ef016e",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-syed-asad-raza-and-others-share-their-thoughts-on-20260307T144220.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc39c9d6692898",
+        "subject": "Syed Asad Raza and others share their thoughts on LinkedIn",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:21Z",
+      "correlation_id": "ab7f2d76-9643-4b5f-ab11-de09c8276ce9",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-nousheen-adeel-and-1-other-person-viewed-your-prof-20260307T144221.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc38f4f840bf00",
+        "subject": "Nousheen Adeel and 1 other person viewed your profile",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:21Z",
+      "correlation_id": "73c98fdb-5bd2-4595-8eb2-b896959b55a0",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-frontend-developer-codealpha-and-codistan-ventures-20260307T144221.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc3264d942c4dc",
+        "subject": "Frontend Developer: CodeAlpha and Codistan Ventures hired roles near you",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:42:40Z",
+      "correlation_id": "678f0dc1-cc9c-476a-9a52-c2a69fdfa1c4",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "result": "failure",
+      "parameters": {
+        "details": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Tasneem\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --d",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:20Z",
+      "correlation_id": "97a59f32-cecf-4246-b68e-a7e406d709ed",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "BrowserContext.close: Target page, context or browser has been closed"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:20Z",
+      "correlation_id": "481f035e-4192-4b3f-a69f-96a6f77bca49",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:31Z",
+      "correlation_id": "d17fb1e8-52f0-4be0-8f79-02e2f087bf6b",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Tasneem\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --d"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:31Z",
+      "correlation_id": "413f6336-a9e6-40a8-b7dc-3313ba3ef4a6",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:46Z",
+      "correlation_id": "4273d9f9-b12b-4cbf-b49b-fc1425fad33e",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Tasneem\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --d"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:43:46Z",
+      "correlation_id": "f1278a3b-13b7-494f-9be4-c87bf39a3254",
+      "actor": "watchdog",
+      "action_type": "watcher_failed",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Max restarts (3) exceeded"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:44:09Z",
+      "correlation_id": "9e4f93e9-9a60-40f9-95ec-39c90615cb29",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedInPoster processed 0 posts for LINKEDIN_POST_2026-02-20.md — check session state or post content",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:45:50Z",
+      "correlation_id": "0d4cb9f4-b61c-4224-a4a0-51cb1c8d3c37",
+      "actor": "linkedin_poster",
+      "action_type": "linkedin_post",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "result": "success",
+      "parameters": {
+        "content_length": 521,
+        "content_preview": "Unpopular opinion: most AI automation projects fail because of trust, not technology. 🎯\n\nEvery AI ac",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:45:51Z",
+      "correlation_id": "e3d5951e-869b-4860-943c-2827ffb28da8",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=linkedin_post",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:05Z",
+      "correlation_id": "106a136e-f653-4a74-b14a-ad841bd37cf7",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.query_selector: Target page, context or browser has been closed"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:05Z",
+      "correlation_id": "8d72a2a4-9d3f-4377-a780-6656dd1b2095",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:20Z",
+      "correlation_id": "9e75f34d-f1c3-4afe-bbe6-c2be1f328d3b",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:20Z",
+      "correlation_id": "a2bd01ad-8aa3-40ed-b436-cbe063f0ed49",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "cc4f1a64-60c2-427c-b652-d114b1449641",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "ad6e1d55-894e-43b4-bcee-9ce5a4147b4f",
+      "actor": "watchdog",
+      "action_type": "watcher_failed",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Max restarts (3) exceeded"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "3c7e4725-d694-4128-aeeb-324691deb244",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "35d32810-01d2-4c77-9336-952e93537c9e",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "85e6bb06-b8d8-4581-b742-eb19898d5a19",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "915e1f60-9946-4b95-968e-37f209e66427",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "c8cb4217-1d16-491a-8e12-e77d749f44bc",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:46:35Z",
+      "correlation_id": "0ea3e1a6-b9ba-4b0c-b26a-07cf825e547c",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:56:34Z",
+      "correlation_id": "f04d3ae4-774f-48f5-a786-803da5045196",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:56:35Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T14:58:12Z",
+      "correlation_id": "0906818a-9b6a-4b2b-b2f7-502fc87ee248",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], div[role=\\\"row\\\""
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:58:12Z",
+      "correlation_id": "c8de4712-551c-4737-b513-24dc6cd86a20",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:58:23Z",
+      "correlation_id": "222b153f-6f6f-456f-9432-24628840cd7a",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_nousheen-adeel_20260307T145823.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Nousheen Adeel",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T14:58:23Z",
+      "correlation_id": "d78be0f1-f080-462a-a2be-447c2dad73ee",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_tasneem-khatri_20260307T145823.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Tasneem Khatri",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:27Z",
+      "correlation_id": "d8d048dc-540a-4081-9268-231ecc599e04",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:27Z",
+      "correlation_id": "dd8fd2f2-a15a-4b0e-866d-2c994af56fb0",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "bd5db7c1-d790-4ca3-92c3-419251beb462",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "ee21127d-e6f4-4899-a4bc-5bb33ce0d9ee",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "372e3204-fac3-494c-9e2c-4a0b08a4f183",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "3c7a6b45-1ded-4bc1-80e0-81e35ae6bce6",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "17c1a486-9e48-48bb-bbd2-9f7d6dabe58d",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:28Z",
+      "correlation_id": "abdc6dcf-fa96-4f2c-9a1f-a9052b554277",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:33Z",
+      "correlation_id": "e8038e70-a433-4893-bf6e-338918768b46",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:01:33Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T15:09:17Z",
+      "correlation_id": "9b8bf7ba-b3a3-4b41-a584-d232f293482b",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:09:17Z",
+      "correlation_id": "b0f8156b-92d2-407c-beef-a6377205eabf",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:09:18Z",
+      "correlation_id": "5540cf17-b864-40e4-be0e-78fbfb2ad5b4",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:09:18Z",
+      "correlation_id": "15351a8d-638a-46b1-a604-b76b4d425c9f",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:11:21Z",
+      "correlation_id": "7ea1a169-2d95-4e31-9a10-b42b1664fd42",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:11:21Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T15:12:36Z",
+      "correlation_id": "a71e989a-9048-4a20-903a-4cee6876b6b3",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:36Z",
+      "correlation_id": "f2f65614-10bd-4272-8291-f5fcd31d8207",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "08f1858d-3486-4a6e-940f-d4faaa9b0f57",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "c065501d-bea0-4211-a1a1-ef676abcb60d",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "e8c66a36-9002-4986-ac41-0e15060ea3c9",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "6b9f9e0e-a099-4832-988e-2bb8c6b6f437",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "d88b093f-0680-4b79-814e-efb6fbda0aa0",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:12:37Z",
+      "correlation_id": "54579d39-03c1-46a5-b1ad-ff31db3cd4e0",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:15:50Z",
+      "correlation_id": "2493b610-3860-4a64-92cb-40e14c1b3291",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:15:50Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T15:17:26Z",
+      "correlation_id": "653170b3-e05b-4d41-992c-3d96b8dd47d8",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "reply-client-request-20260307T151206.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=email_reply",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:18:58Z",
+      "correlation_id": "4bc03372-9211-4d68-8c98-7cb486f5d0d4",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:18:58Z",
+      "correlation_id": "f9dc3b36-1470-4672-b706-0c053113fc11",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:18:59Z",
+      "correlation_id": "effe3691-6494-422e-8545-1782f0309e6d",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:18:59Z",
+      "correlation_id": "5fc6334f-1765-40a5-aeca-9210de5617c6",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:19:00Z",
+      "correlation_id": "fd3f2c76-9b85-4f95-b865-e707f908c3b8",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:19:00Z",
+      "correlation_id": "6bed4560-08a9-43d0-9b41-8de9413685e9",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:19:00Z",
+      "correlation_id": "a916bbe1-76f9-4f18-b732-315436de4f22",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:19:00Z",
+      "correlation_id": "459c6d24-6078-40e4-8b59-f0d01706f63f",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:28:59Z",
+      "correlation_id": "82163925-c8be-44c2-af41-82d1ce82e350",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:28:59Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-07T15:29:05Z",
+      "correlation_id": "abf7838d-3561-420c-864f-cd0c5217c78a",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-senior-developers-the-world-owes-you-an-apology-ch-20260307T152905.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc0e8b55fd9adf",
+        "subject": "Senior Developers — The World Owes You an Apology | Chris Dunlop in Realworld AI Use Cases",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:06Z",
+      "correlation_id": "053808ad-58c1-4aa8-910d-4fa266ff3527",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "reply-client-request-20260307T151206.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=email_reply",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:30Z",
+      "correlation_id": "976beaf4-1a67-449a-8e4a-e2da10543ee8",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:31Z",
+      "correlation_id": "f4d9b4b1-dfed-47b2-9a4f-8c81d0a453f3",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:32Z",
+      "correlation_id": "3f55c198-42ad-4e08-a19b-b49583eca0e9",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:32Z",
+      "correlation_id": "91acc688-1fa5-4001-863c-dc42e7308689",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T15:29:32Z",
+      "correlation_id": "7fef6d36-4b3c-46b6-a0ec-92953da1172d",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    }
+  ]
+}

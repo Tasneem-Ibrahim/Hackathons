@@ -1,0 +1,14 @@
+{
+  "date": "2026-03-06",
+  "entries": [
+    {
+      "timestamp": "2026-03-06T21:23:28Z",
+      "correlation_id": "0b50189d-c7ea-4688-a333-c864a3e6e5cf",
+      "actor": "linkedin_poster",
+      "action_type": "error",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "error": "post_failed",
+      "result": "failure"
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "date": "2026-03-09",
+  "entries": [
+    {
+      "timestamp": "2026-03-09T05:47:28Z",
+      "correlation_id": "43f49bd7-0a59-4244-a65a-f65896c94d4f",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:47:29Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_generated",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Period: 2026-03-03 to 2026-03-09"
+    },
+    {
+      "timestamp": "2026-03-09T05:47:41Z",
+      "correlation_id": "50bf788b-1cf7-4ac7-a64f-3fcc0e0e2a4d",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-claude-code-figma-nick-babich-in-ux-planet-20260309T054741.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cd05bc81e0b0fe",
+        "subject": "Claude Code + Figma = 💛 | Nick Babich in UX Planet",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:47:41Z",
+      "correlation_id": "b95857f0-4b2d-4980-a43e-31fb3606efac",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-your-mongodb-atlas-m0-cluster-has-been-automatical-20260309T054741.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cce0d41ff326a7",
+        "subject": "Your MongoDB Atlas M0 cluster has been automatically paused due to prolonged inactivity",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:47:41Z",
+      "correlation_id": "bc1a7b6b-a597-4255-a696-0b319f23b2a9",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-11-00-am-interview-room-1-00-pm-offer-letter-20260309T054741.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19ccde40e691a2cc",
+        "subject": "11:00 AM. Interview Room. 1:00 PM. Offer Letter.",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:47:53Z",
+      "correlation_id": "4ffa13cc-e9e7-4011-99cd-d3aae2830e8f",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "FACEBOOK_POST_2026-02-21.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=facebook_post",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:48:36Z",
+      "correlation_id": "cb12856b-51d1-4319-a684-ea9b3e0a364e",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://web.whatsapp.com/\", waiting until \"domcontentloaded\"\n"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:48:36Z",
+      "correlation_id": "ae33699c-96f7-4b26-aa8c-568478427645",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:49:32Z",
+      "correlation_id": "870bcfb1-23ba-4e6e-9dbb-22abfda30853",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_tasneem-khatri_20260309T054932.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Tasneem Khatri",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:52:48Z",
+      "correlation_id": "1f326d7c-9e98-4cd9-b88a-0294c7c2207e",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.query_selector: Target page, context or browser has been closed"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:52:48Z",
+      "correlation_id": "ee0f373e-a9c6-4e66-80bc-203550cc40e5",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:52:55Z",
+      "correlation_id": "942fcab7-6f3b-43f1-8c0a-ae979233a00e",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_2026-03-04_ACME.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:53:26Z",
+      "correlation_id": "baaf4885-dd07-4c19-896e-222e57cfe71d",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_2026-03-04_ACME.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:53:36Z",
+      "correlation_id": "580c0ea4-5b14-42de-9483-04c1a645ba79",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:53:37Z",
+      "correlation_id": "f85f2978-21f0-47da-9573-8a67e4ab0721",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:53:38Z",
+      "correlation_id": "9f7f3711-bd20-454e-b5dd-4b13f1af037c",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:53:38Z",
+      "correlation_id": "60c57780-e1f1-4b9f-9a17-52586af3e676",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:57:03Z",
+      "correlation_id": "293f5d44-a72f-498b-9aa3-47a6487bb0a4",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:57:03Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T05:57:18Z",
+      "correlation_id": "41ff9cf0-f192-4d0e-88b3-e41072d5bf8d",
+      "actor": "action_executor",
+      "action_type": "create_invoice",
+      "target": "odoo",
+      "result": "success",
+      "parameters": {
+        "odoo_invoice_id": 1,
+        "odoo_invoice_ref": "INV/2026/00001",
+        "customer_id": 7,
+        "customer_name": "Acme Corp",
+        "invoice_date": "2026-03-04",
+        "line_count": 2,
+        "estimated_total": 1450.0,
+        "source_file": "ODOO_INVOICE_2026-03-04_ACME.md",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:57:18Z",
+      "correlation_id": "41ff9cf0-f192-4d0e-88b3-e41072d5bf8d",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "ODOO_INVOICE_2026-03-04_ACME.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=odoo_invoice",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:58:07Z",
+      "correlation_id": "62c79fb6-45d1-44b3-a27a-23938e1a0795",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:58:07Z",
+      "correlation_id": "15d6d5db-15d8-46d5-8d51-7cd54c97b931",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:58:08Z",
+      "correlation_id": "8dd968f7-a2d8-4cf5-bb07-9169369a18ea",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T05:58:08Z",
+      "correlation_id": "f290e364-65b4-4307-932a-9bea16d624fb",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:09:32Z",
+      "correlation_id": "9bc4f997-2cf4-472a-a191-4cd108be4777",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:09:32Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T06:09:48Z",
+      "correlation_id": "6cfeb42b-bff6-46dc-87cf-6bcfbc240aea",
+      "actor": "action_executor",
+      "action_type": "create_invoice",
+      "target": "odoo",
+      "result": "success",
+      "parameters": {
+        "odoo_invoice_id": 2,
+        "odoo_invoice_ref": "INV/2026/00002",
+        "customer_id": 8,
+        "customer_name": "Alex",
+        "invoice_date": "2026-03-09",
+        "line_count": 1,
+        "estimated_total": 1000.0,
+        "source_file": "ODOO_INVOICE_TEMPLATE.md",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:09:48Z",
+      "correlation_id": "6cfeb42b-bff6-46dc-87cf-6bcfbc240aea",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=odoo_invoice",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:10:43Z",
+      "correlation_id": "fca4c3a2-cc48-462d-a031-9db9a1856fd0",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:10:44Z",
+      "correlation_id": "3a8db91f-ff5e-4578-a438-f9b4bbd55918",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:10:44Z",
+      "correlation_id": "d1b5ce62-b3f7-4d51-9cff-2a7623e3336f",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:09Z",
+      "correlation_id": "647dd18a-1060-4362-96f7-9b7aa3411cd6",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "coroutine ignored GeneratorExit"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:09Z",
+      "correlation_id": "b039e074-659c-4a81-8753-dd403923cdc8",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:10Z",
+      "correlation_id": "87123171-2bb9-4f02-bd47-1803408cf494",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "Facebook",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "coroutine ignored GeneratorExit"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:10Z",
+      "correlation_id": "6631beaa-ba17-4ef5-a8bb-3eb701a3ffce",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:10Z",
+      "correlation_id": "5851660f-8127-41e5-b23d-aa44a342a2f7",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "Twitter",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "coroutine ignored GeneratorExit"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T06:12:10Z",
+      "correlation_id": "53580ee4-1884-456d-826a-d78ea36b4f8a",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:09:52Z",
+      "correlation_id": "56254f31-8a00-4b50-8d63-a58b1395b2c3",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:09:52Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T11:10:08Z",
+      "correlation_id": "4ff0eb9c-a5da-4661-a58d-f7049751a40b",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-final-issue-special-access-series-20260309T111008.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cd1bc6566f9a6f",
+        "subject": "Final issue: special-access series",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:11:27Z",
+      "correlation_id": "7475f53c-767d-4f73-9a5c-4f2aff6e4875",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://web.whatsapp.com/\", waiting until \"domcontentloaded\"\n"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:11:27Z",
+      "correlation_id": "1d14e697-2ce7-41e8-82b9-efdbc3d1e1e9",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:13:10Z",
+      "correlation_id": "e2885a9e-af20-4a9a-a5a4-8b0039bff0cf",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.query_selector: Target page, context or browser has been closed"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:13:10Z",
+      "correlation_id": "322069c5-77c9-424f-8c50-3fdfc1f2578e",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:26:56Z",
+      "correlation_id": "7aa42a87-794f-4e8b-8f50-77f05d595c18",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:28:16Z",
+      "correlation_id": "5039c46c-773a-4cf5-b454-d5bacb737155",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:28:16Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T11:28:22Z",
+      "correlation_id": "0219c643-4513-4f34-8e1e-0df5a29f5686",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:28:55Z",
+      "correlation_id": "90453229-a544-4001-b19f-c596fb83ed85",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:29:27Z",
+      "correlation_id": "a85ee53d-5ac8-443f-83b5-1926eadbad9b",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:29:58Z",
+      "correlation_id": "70a7aa98-bf0f-4a3a-b366-fe7dab9b3bd5",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:30:28Z",
+      "correlation_id": "f607cd11-161b-4e24-9b52-1be24ef1b4b4",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:30:59Z",
+      "correlation_id": "5dd135b2-bb3b-449a-b11e-d9c8a1b73fb3",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:31:30Z",
+      "correlation_id": "f628963b-da2e-404a-91bf-a46443477252",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:32:01Z",
+      "correlation_id": "426e29b4-00da-4f25-b14c-04f078904c4b",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:32:32Z",
+      "correlation_id": "39e14db6-29b7-4eb3-8770-3d7c6e0a1ec0",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:33:03Z",
+      "correlation_id": "33d81c8b-36eb-4b30-8d51-b81a413c9f90",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:33:34Z",
+      "correlation_id": "2839dbbc-0d4f-436b-b8ec-9e56196de57d",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Invoice ID 10 not found",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:34:05Z",
+      "correlation_id": "fdef2e96-8f21-469e-b604-07c6d651faef",
+      "actor": "action_executor",
+      "action_type": "create_payment",
+      "target": "odoo",
+      "result": "success",
+      "parameters": {
+        "odoo_payment_id": 1,
+        "invoice_id": 2,
+        "amount": 1000.0,
+        "payment_date": "2026-03-04",
+        "journal_id": 6,
+        "memo": "cash",
+        "source_file": "ODOO_PAYMENT_TEMPLATE.md",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:34:05Z",
+      "correlation_id": "fdef2e96-8f21-469e-b604-07c6d651faef",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "ODOO_PAYMENT_TEMPLATE.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=odoo_payment",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:45:46Z",
+      "correlation_id": "0b1e55c6-fd7d-472a-a317-cf6b35ecb86a",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "BrowserContext.close: Target page, context or browser has been closed"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:45:46Z",
+      "correlation_id": "7b1b9f8d-5e48-4c80-81ee-3b2026054ffb",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T11:45:53Z",
+      "correlation_id": "0c2759a9-99fc-4d59-8e97-4f4fc1eb9f08",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:33:22Z",
+      "correlation_id": "1574a989-bc54-4364-96c5-c98df196274e",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:33:22Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T12:33:42Z",
+      "correlation_id": "4a5920ca-0808-4d5a-87bc-e4fc765c5437",
+      "actor": "action_executor",
+      "action_type": "create_invoice",
+      "target": "odoo",
+      "result": "success",
+      "parameters": {
+        "odoo_invoice_id": 4,
+        "odoo_invoice_ref": "INV/2026/00003",
+        "customer_id": 9,
+        "customer_name": "Tasneem",
+        "invoice_date": "2026-03-09",
+        "line_count": 1,
+        "estimated_total": 1000.0,
+        "source_file": "ODOO_INVOICE_TEMPLATE.md",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:33:42Z",
+      "correlation_id": "4a5920ca-0808-4d5a-87bc-e4fc765c5437",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=odoo_invoice",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:49Z",
+      "correlation_id": "89430e79-b581-49db-a15a-ea6b854ee9cd",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:49Z",
+      "correlation_id": "62da0b1d-9af9-4910-944f-b38c32f5a504",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "260e5aa2-e4ef-4629-883c-2b81f7bb452a",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "Twitter",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "BrowserContext.close: Connection closed while reading from the driver"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "8f0e9734-17c1-4552-8e27-9d97e775fec3",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "9f90b0c9-df76-4f74-9474-f4c980d01845",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "71da4a22-3b84-4ef4-88b7-6ca8aff982e4",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "d7a458b2-4b28-47b6-b916-6bcfa0c2645b",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "2ccefe65-ee16-44eb-91c2-9d657bd6200f",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:34:51Z",
+      "correlation_id": "983746fd-7808-4fe0-9f53-3283aabcafc0",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:07Z",
+      "correlation_id": "48e3ff10-c93d-412c-8235-f650fb37078e",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:08Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-09T12:45:19Z",
+      "correlation_id": "7d79ff3e-5ea2-4803-9c1b-e7fa3017900a",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-ready-ai-for-everyone-20260309T124519.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cd29a9b9de9587",
+        "subject": "Ready: AI For Everyone",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:23Z",
+      "correlation_id": "5e8e662f-caa3-4b68-9aa0-8b53874e47f8",
+      "actor": "action_executor",
+      "action_type": "create_payment",
+      "target": "odoo",
+      "result": "success",
+      "parameters": {
+        "odoo_payment_id": 2,
+        "invoice_id": 4,
+        "amount": 1000.0,
+        "payment_date": "2026-03-09",
+        "journal_id": 6,
+        "memo": "cash",
+        "source_file": "ODOO_PAYMENT_TEMPLATE copy.md",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:23Z",
+      "correlation_id": "5e8e662f-caa3-4b68-9aa0-8b53874e47f8",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "ODOO_PAYMENT_TEMPLATE copy.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=odoo_payment",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:39Z",
+      "correlation_id": "696e87e4-1865-4dec-9bcb-36cfa54c27fa",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:40Z",
+      "correlation_id": "b10aed1e-1857-4112-a7ac-8e152d614346",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:42Z",
+      "correlation_id": "a2aa99ad-7355-4600-bd80-e96b0833a088",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:42Z",
+      "correlation_id": "64df53e8-99d9-4c04-bde9-5dfef86e9bef",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:42Z",
+      "correlation_id": "5beec8ad-b81e-47cd-b78d-47823e1bcc18",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:42Z",
+      "correlation_id": "def64001-d99e-475c-9401-62e1fd181dc4",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:43Z",
+      "correlation_id": "08795d66-88b2-45fa-9d61-ce7e7f481b8d",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-09T12:45:43Z",
+      "correlation_id": "b68ea390-5a3c-4838-87d0-53c84d82cf9f",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    }
+  ]
+}

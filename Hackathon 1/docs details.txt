@@ -1,0 +1,27 @@
+
+API_KEY:backend1234-tas
+
+
+OPENAI_API_KEY: ***********
+
+
+NEON_DB_URL: postgresql://postgres:ZOAzOZjocIXMgVFOEjvsfGDsYiaWAlFD@postgres.railway.internal:5432/railway
+
+from qdrant_client import QdrantClient
+
+qdrant_client = QdrantClient(
+    url="https://d8e3b0d7-bb86-453a-b2b8-0b208ead72a2.europe-west3-0.gcp.cloud.qdrant.io:6333", 
+    api_key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.o-jK2MvpVbDJ_fPuO0YTggJ_uqKhssUveMIS8D-LTR8",
+)
+
+print(qdrant_client.get_collections())
+
+
+
+Enviornment variable on vercel:
+NEXT_PUBLIC_API_URL:
+https://web-production-dc02.up.railway.app
+
+NEXT_PUBLIC_API_KEY:
+
+backend1234-tas

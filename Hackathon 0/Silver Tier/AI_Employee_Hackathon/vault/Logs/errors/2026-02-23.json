@@ -1,0 +1,23 @@
+{
+  "date": "2026-02-23",
+  "entries": [
+    {
+      "timestamp": "2026-02-23T06:32:47Z",
+      "correlation_id": "5a1f3eb6-e7c5-42fe-9a1a-c9ef0b97fdeb",
+      "actor": "linkedin_poster",
+      "action_type": "error",
+      "target": "LINKEDIN_POST_20260223_01.md",
+      "error": "post_failed",
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T06:36:37Z",
+      "correlation_id": "70c83919-63cd-4402-a7f6-87b7acf8634f",
+      "actor": "linkedin_poster",
+      "action_type": "error",
+      "target": "LINKEDIN_POST_20260223_01.md",
+      "error": "post_failed",
+      "result": "failure"
+    }
+  ]
+}

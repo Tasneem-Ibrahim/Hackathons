@@ -1,0 +1,310 @@
+{
+  "date": "2026-03-08",
+  "entries": [
+    {
+      "timestamp": "2026-03-08T12:38:37Z",
+      "correlation_id": "b302a4e5-816b-4398-91e5-7c17dc5447fd",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:38:38Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-08T12:38:50Z",
+      "correlation_id": "fcf20b64-3fe8-4c3f-a174-2371ee5fa54e",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-a-phone-call-that-saves-lives-20260308T123850.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19ccb36e32f392bf",
+        "subject": "A phone call that saves lives",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:38:50Z",
+      "correlation_id": "e682d92c-ed37-4f31-88ae-28c43ae88553",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-why-i-stopped-reading-self-help-books-and-what-i-r-20260308T123850.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19ccb356a6cf1add",
+        "subject": "Why I Stopped Reading Self-Help Books, And What I Read Instead | Raja Sekar in The Useful Life",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:38:50Z",
+      "correlation_id": "3154b485-2e51-44aa-bd58-a3cd2e050d35",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-is-react-native-finally-ready-to-replace-native-de-20260308T123850.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19cc91940d2f9fef",
+        "subject": "Is React Native Finally Ready to Replace Native Development? It Depends.",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:39:56Z",
+      "correlation_id": "fba1d63d-f77f-4b75-8319-1273df8b8f1a",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_tasneem-khatri_20260308T123956.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Tasneem Khatri",
+        "priority": "medium",
+        "matched_keyword": "project",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:46:39Z",
+      "correlation_id": "076898dc-d79b-48be-835f-4b5f4825689b",
+      "actor": "linkedin_replier",
+      "action_type": "linkedin_reply",
+      "target": "linkedin-reply-tasneem-khatri-20260308T124318.md",
+      "result": "success",
+      "parameters": {
+        "sender": "Tasneem Khatri",
+        "reply_length": 69,
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:46:39Z",
+      "correlation_id": "951bf2e7-d4de-4fe4-a1c3-d4b43ddb3afb",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "linkedin-reply-tasneem-khatri-20260308T124318.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=linkedin_reply",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:47:42Z",
+      "correlation_id": "d063abe7-45e1-45d6-97e1-8b8d8147b24e",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:47:42Z",
+      "correlation_id": "5edb5568-99b5-4a81-8985-8d4385adcc25",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:47:43Z",
+      "correlation_id": "43e2daea-9fd2-4231-a962-d8e2baeac577",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "Facebook",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "coroutine ignored GeneratorExit"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T12:47:43Z",
+      "correlation_id": "a5426248-20d2-4191-a669-8fba1bb1a422",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:08:25Z",
+      "correlation_id": "a0640c87-24eb-41f8-b46a-ca2d1d4abaa0",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:08:25Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-08T13:09:39Z",
+      "correlation_id": "1c12328b-2dd6-4676-8d0f-84ff2262b4a0",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_tasneem-khatri_20260308T130939.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Tasneem Khatri",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:13:40Z",
+      "correlation_id": "dd1cb64b-0cf7-49b0-8b23-bf6cd464eabe",
+      "actor": "whatsapp_watcher",
+      "action_type": "whatsapp_processed",
+      "target": "WHATSAPP_home_20260308T131340.md",
+      "result": "success",
+      "parameters": {
+        "chat_name": "Home",
+        "message_preview": "It's urgent",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:13:40Z",
+      "correlation_id": "dac25236-15d5-4450-9748-7b6f9a7b9da4",
+      "actor": "whatsapp_watcher",
+      "action_type": "whatsapp_processed",
+      "target": "WHATSAPP_2_20260308T131340.md",
+      "result": "success",
+      "parameters": {
+        "chat_name": "🌹2 🕌 تہجد اللہ سےُملاقات🕋",
+        "message_preview": "PST AT \n\n2-00 pm to 4 -00 pm\n\n\n\nDuaa\n\nTafseer ul Quran\n\nLive\n\n\n\n  ZOOM LINK\n\n\n\nhttps://us06web.zoom.",
+        "priority": "medium",
+        "matched_keyword": "meeting",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:22:32Z",
+      "correlation_id": "32c40aa1-93e2-41e2-8f88-f82c5c682639",
+      "actor": "whatsapp_replier",
+      "action_type": "whatsapp_reply",
+      "target": "whatsapp-reply-home-20260308T131433.md",
+      "result": "success",
+      "parameters": {
+        "chat_name": "Home",
+        "reply_length": 7,
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:22:33Z",
+      "correlation_id": "815c559d-4c0b-438f-9eda-71d75777acdf",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "whatsapp-reply-home-20260308T131433.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=whatsapp_reply",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:23:06Z",
+      "correlation_id": "037336d1-f4da-4acb-a3e4-7a7f60cfdc43",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:23:06Z",
+      "correlation_id": "cc51230a-1e95-4451-8243-12b97734b514",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:23:07Z",
+      "correlation_id": "9a06b551-2251-49c2-bd37-4a0da7aef819",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "Facebook",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "coroutine ignored GeneratorExit"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T13:23:07Z",
+      "correlation_id": "50fb52a6-abb3-429e-82d8-5a72c456ad92",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    }
+  ]
+}

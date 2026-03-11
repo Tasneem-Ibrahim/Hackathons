@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-25",
+  "entries": [
+    {
+      "timestamp": "2026-02-25T10:59:56Z",
+      "correlation_id": "536ed488-3951-4043-a72f-bace0f9b73fc",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}

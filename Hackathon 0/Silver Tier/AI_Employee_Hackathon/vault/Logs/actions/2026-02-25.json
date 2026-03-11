@@ -1,0 +1,467 @@
+{
+  "date": "2026-02-25",
+  "entries": [
+    {
+      "timestamp": "2026-02-25T10:57:27Z",
+      "correlation_id": "c3bbdeda-1662-417c-ab2e-d9b048d5ea71",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:57:52Z",
+      "correlation_id": "c08701e4-cd3e-4d3c-be11-e3aadb6f38a1",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-welcome-to-nanobananas-ai-20260225T105752.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c8a4f4fd112de1",
+        "subject": "🎉 Welcome to NanoBananas AI",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:57:52Z",
+      "correlation_id": "58d384b5-ff3b-443a-b642-6d135523a32b",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-re-technical-support-20260225T105752.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c2507d4c632ddd",
+        "subject": "Re: Technical Support",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:58:27Z",
+      "correlation_id": "6442e5f1-5703-45d6-a174-064ef9c2e224",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], canvas[aria-labe"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:58:27Z",
+      "correlation_id": "6a0bebda-db6c-4b72-8bfb-ec6ca2db6880",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:02Z",
+      "correlation_id": "e6613a7d-89d7-45ef-962d-0efdb9c8c13a",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_tasneem-khatri_20260225T105902.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Tasneem Khatri",
+        "priority": "high",
+        "matched_keyword": "urgent",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:05Z",
+      "correlation_id": "d248932c-1af4-4fbf-82c7-fc79155b3510",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], canvas[aria-labe"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:05Z",
+      "correlation_id": "0afa0f8d-2508-4308-b8bf-9743dfc01c1b",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:45Z",
+      "correlation_id": "5c664f35-7c3e-4e6f-a3e8-718f3c389ff8",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], canvas[aria-labe"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:45Z",
+      "correlation_id": "c007fa57-8aac-4843-b53d-385e54aff25a",
+      "actor": "watchdog",
+      "action_type": "watcher_failed",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Max restarts (3) exceeded"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:52Z",
+      "correlation_id": "0611e8e0-f1b9-44d1-a38b-afed1639e625",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:53Z",
+      "correlation_id": "4ed7fbcc-b028-4fc0-a84f-7f33b025972d",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "LinkedIn",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "BrowserContext.close: Connection closed while reading from the driver"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:53Z",
+      "correlation_id": "c519a0d0-6260-41eb-80de-ea6abaa68dd0",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:57Z",
+      "correlation_id": "a9446c90-e0d9-4f69-9c34-b4bf15409211",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T10:59:57Z",
+      "correlation_id": "7b0f2462-d794-495a-9b84-3adffba7f7f1",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:11Z",
+      "correlation_id": "98d82d83-d42b-4af8-9b7f-c1a34482d19d",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:15Z",
+      "correlation_id": "47103334-6a9d-4d8d-86bf-df91496c42ba",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:15Z",
+      "correlation_id": "2bb14d73-4400-4064-828f-17c439938ce6",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:15Z",
+      "correlation_id": "717f92ec-5e7f-495f-8f7c-c6ce1fec5768",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:15Z",
+      "correlation_id": "cd11804e-1584-46eb-b166-fce90a93565c",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:32Z",
+      "correlation_id": "23775a5c-c351-43ec-bf21-74068cd1a9c0",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:45Z",
+      "correlation_id": "ce75f4b2-4da4-4fcc-8fdb-821ef472bf07",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-re-technical-support-20260225T113045.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c2507b50405121",
+        "subject": "Re: Technical Support",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:46Z",
+      "correlation_id": "741b12d2-58d1-4f35-9db7-c04150e32e14",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-improve-your-coding-skills-with-30-days-of-code-20260225T113046.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c241d7587715fa",
+        "subject": "Improve your coding skills with 30 Days of Code",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:46Z",
+      "correlation_id": "a2a42346-f453-4a99-845a-c1be54ef6eb4",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-re-technical-support-20260225T113046.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c1efd1cb599a93",
+        "subject": "Re: Technical Support",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:47Z",
+      "correlation_id": "7a571812-9592-41f0-a1aa-c61b294f1420",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-re-technical-support-20260225T113047.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c1cf6d7a8b1f93",
+        "subject": "Re: Technical Support",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:48Z",
+      "correlation_id": "04af636c-ee57-4bb6-9877-c82276f75893",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-re-fwd-node-js-srv-dns-connection-error-econnrefus-20260225T113048.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c1c3ed7207b4cd",
+        "subject": "RE: Fwd: Node.js SRV DNS connection error (ECONNREFUSED) on one Windows machine",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:49Z",
+      "correlation_id": "7b760a46-649f-474b-881d-50bf5b424220",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-mongodb-verification-code-743383-20260225T113049.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19bbd57242725616",
+        "subject": "MongoDB verification code: 743383",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:50Z",
+      "correlation_id": "b321f037-1173-497f-8fef-43c9f5f8fd93",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-tasneem-techsprint-catch-up-on-moments-you-ve-miss-20260225T113050.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19bb369dab389996",
+        "subject": "tasneem.techsprint, catch up on moments you've missed",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:30:50Z",
+      "correlation_id": "03ee5d11-9a9c-4773-b59d-620d74645e76",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-480131-vercel-sign-in-verification-20260225T113050.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19b2c8d21e59e01d",
+        "subject": "480131 - Vercel Sign-in Verification",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:37:29Z",
+      "correlation_id": "d7197d84-988c-4b1e-9f8f-9ff6d529628e",
+      "actor": "whatsapp_watcher",
+      "action_type": "whatsapp_processed",
+      "target": "WHATSAPP_innovista_20260225T113729.md",
+      "result": "success",
+      "parameters": {
+        "chat_name": "Innovista",
+        "message_preview": "Don't try to read the whole book in a single day, that's not gonna be fruitful as you'll forget most",
+        "priority": "medium",
+        "matched_keyword": "help",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:44:50Z",
+      "correlation_id": "7466a33c-b815-49dd-98a5-3f71510d8c56",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:44:51Z",
+      "correlation_id": "17f8b091-41d5-457d-9ce7-3355787e285e",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:44:51Z",
+      "correlation_id": "1be8e297-37a3-485c-885f-b28452c92e45",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T11:44:51Z",
+      "correlation_id": "8c0c7675-dbac-443f-b40e-ed11022d2f1f",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    }
+  ]
+}

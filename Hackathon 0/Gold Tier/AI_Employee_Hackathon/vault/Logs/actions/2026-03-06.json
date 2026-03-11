@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-06",
+  "entries": [
+    {
+      "timestamp": "2026-03-06T21:26:10Z",
+      "correlation_id": "27175425-df67-4ef3-94b3-8a2091c14c53",
+      "actor": "linkedin_poster",
+      "action_type": "linkedin_post",
+      "target": "LINKEDIN_POST_2026-02-20.md",
+      "result": "success",
+      "parameters": {
+        "content_length": 521,
+        "content_preview": "Unpopular opinion: most AI automation projects fail because of trust, not technology. 🎯\n\nEvery AI ac",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    }
+  ]
+}
